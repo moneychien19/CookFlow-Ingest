@@ -2450,6 +2450,13 @@
     "note": "Frying is preparation; may actually refer to ripe plantains."
   },
   {
+    "sourceName": "fried shallots",
+    "canonicalName": "fried shallot",
+    "unit": "g",
+    "isStaple": false,
+    "note": "Proposed by normalize: 3 tbsp at about 5 g per tbsp of crispy fried shallots."
+  },
+  {
     "sourceName": "fries",
     "canonicalName": "fries",
     "unit": "g",
@@ -5180,6 +5187,13 @@
     "note": "Mixture prepared during the recipe, not a single pantry item."
   },
   {
+    "sourceName": "rock sugar",
+    "canonicalName": "rock sugar",
+    "unit": "g",
+    "isStaple": false,
+    "note": "Proposed by normalize: 2.5 tbsp of crushed rock sugar at about 12 g per tbsp."
+  },
+  {
     "sourceName": "rocket",
     "canonicalName": "arugula",
     "unit": "bunch",
@@ -5780,6 +5794,13 @@
     "unit": "ml",
     "isStaple": false,
     "note": null
+  },
+  {
+    "sourceName": "soy sauce paste",
+    "canonicalName": "soy sauce paste",
+    "unit": "ml",
+    "isStaple": false,
+    "note": "Proposed by normalize: Thick Taiwanese soy sauce paste, 1 tbsp is about 15 ml."
   },
   {
     "sourceName": "soya bean",

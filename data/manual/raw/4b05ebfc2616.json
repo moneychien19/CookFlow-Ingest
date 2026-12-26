@@ -1,0 +1,44 @@
+{
+  "id": "4b05ebfc2616",
+  "text": "Beef Bowl\nServes 2\n\nIngredients\n300-350 g thinly sliced beef\n2 bowls cooked rice\n1 onion\n3 tbsp soy sauce\n2 tbsp mirin\n1.5 tbsp rice wine\n1 tbsp sugar\n150 ml water\n\nMethod\nIn a frying pan, combine the water, soy sauce, mirin, sake, sugar, and onion. Simmer over medium heat for about 5-8 minutes.\nAdd the beef and simmer over medium-low heat for about 3-5 minutes.\nTurn off the heat and let the beef soak in the sauce for 2-3 minutes.\n",
+  "title": "Beef Bowl",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "beef",
+      "measure": "300-350 g thinly sliced"
+    },
+    {
+      "name": "cooked rice",
+      "measure": "2 bowls"
+    },
+    {
+      "name": "onion",
+      "measure": "1"
+    },
+    {
+      "name": "soy sauce",
+      "measure": "3 tbsp"
+    },
+    {
+      "name": "mirin",
+      "measure": "2 tbsp"
+    },
+    {
+      "name": "rice wine",
+      "measure": "1.5 tbsp"
+    },
+    {
+      "name": "sugar",
+      "measure": "1 tbsp"
+    },
+    {
+      "name": "water",
+      "measure": "150 ml"
+    }
+  ],
+  "instructions": "In a frying pan, combine the water, soy sauce, mirin, sake, sugar, and onion. Simmer over medium heat for about 5-8 minutes.\nAdd the beef and simmer over medium-low heat for about 3-5 minutes.\nTurn off the heat and let the beef soak in the sauce for 2-3 minutes.",
+  "unlisted": [],
+  "merges": []
+}

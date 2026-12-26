@@ -1,0 +1,565 @@
+[
+  {
+    "source": "manual",
+    "sourceId": "4b05ebfc2616",
+    "title": "Beef Bowl",
+    "imageUrl": null,
+    "instructions": "1. In a frying pan, combine the water, soy sauce, mirin, sake, sugar, and onion. Simmer over medium heat for about 5-8 minutes.\n2. Add the beef and simmer over medium-low heat for about 3-5 minutes.\n3. Turn off the heat and let the beef soak in the sauce for 2-3 minutes.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "beef",
+        "sourceMeasure": "300-350 g thinly sliced",
+        "ingredient": "beef",
+        "quantity": 325,
+        "method": "claude",
+        "note": "Midpoint of the 300-350 g range."
+      },
+      {
+        "sourceName": "cooked rice",
+        "sourceMeasure": "2 bowls",
+        "ingredient": "rice",
+        "quantity": 240,
+        "method": "manual",
+        "note": "2 bowls at 120 g uncooked rice per bowl"
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "1",
+        "ingredient": "onion",
+        "quantity": 1,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "soy sauce",
+        "sourceMeasure": "3 tbsp",
+        "ingredient": "soy sauce",
+        "quantity": 45,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "mirin",
+        "sourceMeasure": "2 tbsp",
+        "ingredient": "mirin",
+        "quantity": 30,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "rice wine",
+        "sourceMeasure": "1.5 tbsp",
+        "ingredient": "rice wine",
+        "quantity": 22.5,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "sugar",
+        "sourceMeasure": "1 tbsp",
+        "ingredient": "sugar",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      },
+      {
+        "sourceName": "water",
+        "sourceMeasure": "150 ml",
+        "ingredient": "water",
+        "quantity": 150,
+        "method": "rule",
+        "note": null
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "07d81ee0795c",
+    "title": "Beef Fried Rice",
+    "imageUrl": null,
+    "instructions": "1. Dice the beef into 1.5-2 cm cubes. Mix with 1 tbsp soy sauce, 1 tbsp rice wine, and 1 tsp oil, and marinate for 10-15 minutes.\n2. Heat oil in a pan and add the beef. Sear until each side is browned, then set aside.\n3. Scramble the beaten eggs in oil until about 70% cooked, then set aside.\n4. Stir-fry the diced onion, minced garlic, and the white parts of the scallions until the onion turns translucent.\n5. Add the rice to the pan and stir-fry over high heat for 2-3 minutes.\n6. Push the rice to the sides to clear a space in the middle. Pour in 1-1.5 tbsp soy sauce, 1 tbsp oyster sauce, and 0.5 tsp sugar, let the soy sauce sizzle until fragrant, then toss everything with the rice.\n7. Return the beef, eggs, and the green parts of the scallions to the pan, stir-fry over high heat for 1 minute, and serve.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "beef chunks",
+        "sourceMeasure": "300-350 g",
+        "ingredient": "beef",
+        "quantity": 325,
+        "method": "claude",
+        "note": "Middle of the 300-350 g range."
+      },
+      {
+        "sourceName": "cooked rice",
+        "sourceMeasure": "2 bowls",
+        "ingredient": "rice",
+        "quantity": 240,
+        "method": "manual",
+        "note": "2 bowls at 120 g uncooked rice per bowl"
+      },
+      {
+        "sourceName": "eggs",
+        "sourceMeasure": "2",
+        "ingredient": "egg",
+        "quantity": 2,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "1/2",
+        "ingredient": "onion",
+        "quantity": 0.5,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "garlic",
+        "sourceMeasure": "2 cloves",
+        "ingredient": "garlic",
+        "quantity": 2,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "scallions",
+        "sourceMeasure": "2",
+        "ingredient": "green onion",
+        "quantity": 2,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "soy sauce",
+        "sourceMeasure": "2-2.5 tbsp",
+        "ingredient": "soy sauce",
+        "quantity": 33.75,
+        "method": "claude",
+        "note": "Middle of 2-2.5 tbsp is 2.25 tbsp at 15 ml each."
+      },
+      {
+        "sourceName": "rice wine",
+        "sourceMeasure": "1 tbsp",
+        "ingredient": "rice wine",
+        "quantity": 15,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "oyster sauce",
+        "sourceMeasure": "1 tbsp",
+        "ingredient": "oyster sauce",
+        "quantity": 15,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "sugar",
+        "sourceMeasure": "0.5 tsp",
+        "ingredient": "sugar",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      },
+      {
+        "sourceName": "oil",
+        "sourceMeasure": "as needed",
+        "ingredient": "vegetable oil",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      },
+      {
+        "sourceName": "salt",
+        "sourceMeasure": "to taste",
+        "ingredient": "salt",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "82d09146f9ed",
+    "title": "Braised Pork Rice",
+    "imageUrl": null,
+    "instructions": "1. Put the pork belly into a dry pan with no oil and render it slowly over medium-low heat until the rendered fat turns clear.\n2. Add the shallots and stir-fry briefly.\n3. Add the soy sauce, soy sauce paste, rice wine, and rock sugar. Stir-fry for 1-2 minutes so the soy sauce caramelizes slightly.\n4. Add the water and bring to a boil, then turn the heat to the lowest setting, cover, and braise for 45-60 minutes.\n5. Uncover and simmer for another 10-20 minutes to reduce the sauce.\n6. Serve over the rice.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "pork belly",
+        "sourceMeasure": "500 g",
+        "ingredient": "pork belly",
+        "quantity": 500,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "cooked rice",
+        "sourceMeasure": "2 bowls",
+        "ingredient": "rice",
+        "quantity": 240,
+        "method": "manual",
+        "note": "2 bowls at 120 g uncooked rice per bowl"
+      },
+      {
+        "sourceName": "shallots",
+        "sourceMeasure": "4-6",
+        "ingredient": "shallot",
+        "quantity": 5,
+        "method": "claude",
+        "note": "Midpoint of the 4-6 shallot range."
+      },
+      {
+        "sourceName": "garlic",
+        "sourceMeasure": "3-4 cloves",
+        "ingredient": "garlic",
+        "quantity": 3.5,
+        "method": "claude",
+        "note": "Midpoint of the 3-4 clove range."
+      },
+      {
+        "sourceName": "soy sauce",
+        "sourceMeasure": "4.5 tbsp",
+        "ingredient": "soy sauce",
+        "quantity": 67.5,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "soy sauce paste",
+        "sourceMeasure": "1 tbsp",
+        "ingredient": "soy sauce paste",
+        "quantity": 15,
+        "method": "claude",
+        "note": "Thick Taiwanese soy sauce paste, 1 tbsp is about 15 ml."
+      },
+      {
+        "sourceName": "rice wine",
+        "sourceMeasure": "2 tbsp",
+        "ingredient": "rice wine",
+        "quantity": 30,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "rock sugar",
+        "sourceMeasure": "2.5 tbsp",
+        "ingredient": "rock sugar",
+        "quantity": 30,
+        "method": "claude",
+        "note": "2.5 tbsp of crushed rock sugar at about 12 g per tbsp."
+      },
+      {
+        "sourceName": "water",
+        "sourceMeasure": "400-500 ml",
+        "ingredient": "water",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "a69be557aaee",
+    "title": "Potato Soup",
+    "imageUrl": null,
+    "instructions": "1. Stir-fry the onion until translucent.\n2. Add the bacon and stir-fry together.\n3. Add the water, chicken bouillon powder, and potatoes. Bring to a boil, then cook over medium heat for 20 minutes.\n4. Take out the potatoes, blend them into a purée, then return them to the pot and simmer over low heat for 10 minutes.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "potatoes",
+        "sourceMeasure": "3",
+        "ingredient": "potato",
+        "quantity": 3,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "bacon",
+        "sourceMeasure": "1 strip",
+        "ingredient": "bacon",
+        "quantity": 25,
+        "method": "claude",
+        "note": "1 strip of bacon at about 25 g per strip."
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "1",
+        "ingredient": "onion",
+        "quantity": 1,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "water",
+        "sourceMeasure": "1000 ml",
+        "ingredient": "water",
+        "quantity": 1000,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "chicken bouillon powder",
+        "sourceMeasure": "1.5 tsp",
+        "ingredient": "chicken bouillon powder",
+        "quantity": 4.5,
+        "method": "claude",
+        "note": "1.5 tsp at about 3 g per tsp of bouillon powder."
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "c779fbbbc10a",
+    "title": "Omurice",
+    "imageUrl": null,
+    "instructions": "1. Cook the rice.\n2. Stir-fry the onion until translucent. Add the ham and cook through.\n3. Add the rice and break it up.\n4. Squeeze the ketchup onto an empty side of the pan and fry it for 20-30 seconds. Mix the ketchup into the rice.\n5. Season with salt or black pepper.\n6. For the omelettes, beat 2 eggs with salt, pour into the pan, and cook over medium-low heat. Take it off the heat once the bottom has set.\n7. Repeat with the other 2 eggs to make a second omelette.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "ham",
+        "sourceMeasure": "100-150 g",
+        "ingredient": "ham",
+        "quantity": 125,
+        "method": "claude",
+        "note": "Middle of the 100-150 g range."
+      },
+      {
+        "sourceName": "eggs",
+        "sourceMeasure": "4",
+        "ingredient": "egg",
+        "quantity": 4,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "cooked rice",
+        "sourceMeasure": "2 bowls",
+        "ingredient": "rice",
+        "quantity": 240,
+        "method": "manual",
+        "note": "2 bowls at 120 g uncooked rice per bowl"
+      },
+      {
+        "sourceName": "ketchup",
+        "sourceMeasure": "3-4 tbsp",
+        "ingredient": "ketchup",
+        "quantity": 52.5,
+        "method": "claude",
+        "note": "3.5 tbsp (middle of 3-4) at 15 ml per tbsp."
+      },
+      {
+        "sourceName": "salt",
+        "sourceMeasure": "a pinch of",
+        "ingredient": "salt",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      },
+      {
+        "sourceName": "black pepper",
+        "sourceMeasure": "a pinch of",
+        "ingredient": "black pepper",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "0.5",
+        "ingredient": "onion",
+        "quantity": 0.5,
+        "method": "rule",
+        "note": null
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "d75bad6d0847",
+    "title": "Stewed Beef Brisket with Tomato",
+    "imageUrl": null,
+    "instructions": "1. Put the beef in a pot of cold water with ginger or rice wine, bring to a boil to remove any gamey smell, then drain.\n2. Stir-fry the onion until translucent.\n3. Add the rock sugar, soy sauce, oyster sauce, and bay leaves and stir-fry briefly.\n4. Add the tomatoes and carrot, pour in enough water to cover the meat, and simmer over medium-low heat for 20 minutes.\n5. Add the potatoes and keep simmering until they are soft.\n6. Turn up the heat to reduce the sauce.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "carrot",
+        "sourceMeasure": "1",
+        "ingredient": "carrot",
+        "quantity": 1,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "potatoes",
+        "sourceMeasure": "2",
+        "ingredient": "potato",
+        "quantity": 2,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "tomatoes",
+        "sourceMeasure": "2",
+        "ingredient": "tomato",
+        "quantity": 2,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "1/2",
+        "ingredient": "onion",
+        "quantity": 0.5,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "beef chunks",
+        "sourceMeasure": "400 g",
+        "ingredient": "beef brisket",
+        "quantity": 400,
+        "method": "claude",
+        "note": "400 g of beef chunks, which are brisket per the recipe title."
+      },
+      {
+        "sourceName": "rock sugar",
+        "sourceMeasure": "5 pieces",
+        "ingredient": "rock sugar",
+        "quantity": 25,
+        "method": "manual",
+        "note": "5 pieces at about 5 g each"
+      },
+      {
+        "sourceName": "soy sauce",
+        "sourceMeasure": "3 tbsp",
+        "ingredient": "soy sauce",
+        "quantity": 45,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "oyster sauce",
+        "sourceMeasure": "1 tbsp",
+        "ingredient": "oyster sauce",
+        "quantity": 15,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "bay leaves",
+        "sourceMeasure": "a few",
+        "ingredient": "bay leaf",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      }
+    ]
+  },
+  {
+    "source": "manual",
+    "sourceId": "dac2aee15f9f",
+    "title": "Oyakodon (Chicken and Egg Bowl)",
+    "imageUrl": null,
+    "instructions": "1. Stir-fry the onion until translucent.\n2. Add the chicken thigh and stir-fry together.\n3. Add the water, soy sauce, mirin, rice wine, and sugar. Cover and simmer over medium-low heat for 6-8 minutes.\n4. Pour in two-thirds of the beaten eggs and gently shake the pan until the eggs are half set.\n5. Pour in the rest of the eggs, turn off the heat, cover, and let it sit for 1 minute.",
+    "servings": 2,
+    "tags": [],
+    "status": "approved",
+    "dropReason": null,
+    "lines": [
+      {
+        "sourceName": "boneless chicken thigh",
+        "sourceMeasure": "300-350 g",
+        "ingredient": "chicken thigh",
+        "quantity": 325,
+        "method": "claude",
+        "note": "Middle of the 300-350 g range."
+      },
+      {
+        "sourceName": "onion",
+        "sourceMeasure": "1",
+        "ingredient": "onion",
+        "quantity": 1,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "eggs",
+        "sourceMeasure": "3",
+        "ingredient": "egg",
+        "quantity": 3,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "cooked rice",
+        "sourceMeasure": "2 bowls",
+        "ingredient": "rice",
+        "quantity": 240,
+        "method": "manual",
+        "note": "2 bowls at 120 g uncooked rice per bowl"
+      },
+      {
+        "sourceName": "water",
+        "sourceMeasure": "150 ml",
+        "ingredient": "water",
+        "quantity": 150,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "soy sauce",
+        "sourceMeasure": "2 tbsp",
+        "ingredient": "soy sauce",
+        "quantity": 30,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "mirin",
+        "sourceMeasure": "2 tbsp",
+        "ingredient": "mirin",
+        "quantity": 30,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "rice wine",
+        "sourceMeasure": "2 tbsp",
+        "ingredient": "rice wine",
+        "quantity": 30,
+        "method": "rule",
+        "note": null
+      },
+      {
+        "sourceName": "sugar",
+        "sourceMeasure": "1 tsp",
+        "ingredient": "sugar",
+        "quantity": 1,
+        "method": "rule",
+        "note": "nominal staple quantity"
+      }
+    ]
+  }
+]

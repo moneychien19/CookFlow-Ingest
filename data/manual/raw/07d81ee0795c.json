@@ -1,0 +1,60 @@
+{
+  "id": "07d81ee0795c",
+  "text": "Beef Fried Rice\nServes 2\n\nIngredients\n300-350 g beef chunks\n2 bowls cooked rice\n2 eggs\n1/2 onion\n2 cloves garlic\n2 scallions\n2-2.5 tbsp soy sauce\n1 tbsp rice wine\n1 tbsp oyster sauce\n0.5 tsp sugar\noil as needed\nsalt to taste\n\nMethod\nDice the beef into 1.5-2 cm cubes. Mix with 1 tbsp soy sauce, 1 tbsp rice wine, and 1 tsp oil, and marinate for 10-15 minutes.\nHeat oil in a pan and add the beef. Sear until each side is browned, then set aside.\nScramble the beaten eggs in oil until about 70% cooked, then set aside.\nStir-fry the diced onion, minced garlic, and the white parts of the scallions until the onion turns translucent.\nAdd the rice to the pan and stir-fry over high heat for 2-3 minutes.\nPush the rice to the sides to clear a space in the middle. Pour in 1-1.5 tbsp soy sauce, 1 tbsp oyster sauce, and 0.5 tsp sugar, let the soy sauce sizzle until fragrant, then toss everything with the rice.\nReturn the beef, eggs, and the green parts of the scallions to the pan, stir-fry over high heat for 1 minute, and serve.\n",
+  "title": "Beef Fried Rice",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "beef chunks",
+      "measure": "300-350 g"
+    },
+    {
+      "name": "cooked rice",
+      "measure": "2 bowls"
+    },
+    {
+      "name": "eggs",
+      "measure": "2"
+    },
+    {
+      "name": "onion",
+      "measure": "1/2"
+    },
+    {
+      "name": "garlic",
+      "measure": "2 cloves"
+    },
+    {
+      "name": "scallions",
+      "measure": "2"
+    },
+    {
+      "name": "soy sauce",
+      "measure": "2-2.5 tbsp"
+    },
+    {
+      "name": "rice wine",
+      "measure": "1 tbsp"
+    },
+    {
+      "name": "oyster sauce",
+      "measure": "1 tbsp"
+    },
+    {
+      "name": "sugar",
+      "measure": "0.5 tsp"
+    },
+    {
+      "name": "oil",
+      "measure": "as needed"
+    },
+    {
+      "name": "salt",
+      "measure": "to taste"
+    }
+  ],
+  "instructions": "Dice the beef into 1.5-2 cm cubes. Mix with 1 tbsp soy sauce, 1 tbsp rice wine, and 1 tsp oil, and marinate for 10-15 minutes.\nHeat oil in a pan and add the beef. Sear until each side is browned, then set aside.\nScramble the beaten eggs in oil until about 70% cooked, then set aside.\nStir-fry the diced onion, minced garlic, and the white parts of the scallions until the onion turns translucent.\nAdd the rice to the pan and stir-fry over high heat for 2-3 minutes.\nPush the rice to the sides to clear a space in the middle. Pour in 1-1.5 tbsp soy sauce, 1 tbsp oyster sauce, and 0.5 tsp sugar, let the soy sauce sizzle until fragrant, then toss everything with the rice.\nReturn the beef, eggs, and the green parts of the scallions to the pan, stir-fry over high heat for 1 minute, and serve.",
+  "unlisted": [],
+  "merges": []
+}

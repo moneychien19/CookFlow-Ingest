@@ -1,0 +1,51 @@
+{
+  "id": "d75bad6d0847",
+  "text": "Stewed Beef Brisket with Tomato\nServes 2\n\nIngredients\n1 carrot\n2 potatoes\n2 tomatoes\n1/2 onion\n400 g beef chunks\n5 pieces rock sugar\n3 tbsp soy sauce\n1 tbsp oyster sauce\na few bay leaves\n\nMethod\nPut the beef in a pot of cold water with ginger or rice wine, bring to a boil to remove any gamey smell, then drain.\nStir-fry the onion until translucent.\nAdd the rock sugar, soy sauce, oyster sauce, and bay leaves and stir-fry briefly.\nAdd the tomatoes and carrot, pour in enough water to cover the meat, and simmer over medium-low heat for 20 minutes.\nAdd the potatoes and keep simmering until they are soft.\nTurn up the heat to reduce the sauce.\n",
+  "title": "Stewed Beef Brisket with Tomato",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "carrot",
+      "measure": "1"
+    },
+    {
+      "name": "potatoes",
+      "measure": "2"
+    },
+    {
+      "name": "tomatoes",
+      "measure": "2"
+    },
+    {
+      "name": "onion",
+      "measure": "1/2"
+    },
+    {
+      "name": "beef chunks",
+      "measure": "400 g"
+    },
+    {
+      "name": "rock sugar",
+      "measure": "5 pieces"
+    },
+    {
+      "name": "soy sauce",
+      "measure": "3 tbsp"
+    },
+    {
+      "name": "oyster sauce",
+      "measure": "1 tbsp"
+    },
+    {
+      "name": "bay leaves",
+      "measure": "a few"
+    }
+  ],
+  "instructions": "Put the beef in a pot of cold water with ginger or rice wine, bring to a boil to remove any gamey smell, then drain.\nStir-fry the onion until translucent.\nAdd the rock sugar, soy sauce, oyster sauce, and bay leaves and stir-fry briefly.\nAdd the tomatoes and carrot, pour in enough water to cover the meat, and simmer over medium-low heat for 20 minutes.\nAdd the potatoes and keep simmering until they are soft.\nTurn up the heat to reduce the sauce.",
+  "unlisted": [
+    "ginger",
+    "rice wine"
+  ],
+  "merges": []
+}

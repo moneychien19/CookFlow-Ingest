@@ -1,0 +1,48 @@
+{
+  "id": "82d09146f9ed",
+  "text": "Braised Pork Rice\nServes 2\n\nIngredients\n500 g pork belly\n2 bowls cooked rice\n4-6 shallots\n3-4 cloves garlic\n4.5 tbsp soy sauce\n1 tbsp soy sauce paste (regular soy sauce works too)\n2 tbsp rice wine\n2.5 tbsp rock sugar\n400-500 ml water\n\nMethod\nPut the pork belly into a dry pan with no oil and render it slowly over medium-low heat until the rendered fat turns clear.\nAdd the shallots and stir-fry briefly.\nAdd the soy sauce, soy sauce paste, rice wine, and rock sugar. Stir-fry for 1-2 minutes so the soy sauce caramelizes slightly.\nAdd the water and bring to a boil, then turn the heat to the lowest setting, cover, and braise for 45-60 minutes.\nUncover and simmer for another 10-20 minutes to reduce the sauce.\nServe over the rice.\n",
+  "title": "Braised Pork Rice",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "pork belly",
+      "measure": "500 g"
+    },
+    {
+      "name": "cooked rice",
+      "measure": "2 bowls"
+    },
+    {
+      "name": "shallots",
+      "measure": "4-6"
+    },
+    {
+      "name": "garlic",
+      "measure": "3-4 cloves"
+    },
+    {
+      "name": "soy sauce",
+      "measure": "4.5 tbsp"
+    },
+    {
+      "name": "soy sauce paste",
+      "measure": "1 tbsp"
+    },
+    {
+      "name": "rice wine",
+      "measure": "2 tbsp"
+    },
+    {
+      "name": "rock sugar",
+      "measure": "2.5 tbsp"
+    },
+    {
+      "name": "water",
+      "measure": "400-500 ml"
+    }
+  ],
+  "instructions": "Put the pork belly into a dry pan with no oil and render it slowly over medium-low heat until the rendered fat turns clear.\nAdd the shallots and stir-fry briefly.\nAdd the soy sauce, soy sauce paste, rice wine, and rock sugar. Stir-fry for 1-2 minutes so the soy sauce caramelizes slightly.\nAdd the water and bring to a boil, then turn the heat to the lowest setting, cover, and braise for 45-60 minutes.\nUncover and simmer for another 10-20 minutes to reduce the sauce.\nServe over the rice.",
+  "unlisted": [],
+  "merges": []
+}

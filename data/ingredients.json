@@ -1829,7 +1829,7 @@
     "unit": "ml",
     "isStaple": false,
     "aliases": [],
-    "reviewed": false,
+    "reviewed": true,
     "note": "\"dark soy sauce\": Kept separate from regular soy sauce."
   },
   {
@@ -2352,6 +2352,16 @@
     "aliases": [],
     "reviewed": false,
     "note": null
+  },
+  {
+    "name": "fried shallot",
+    "unit": "g",
+    "isStaple": false,
+    "aliases": [
+      "fried shallots"
+    ],
+    "reviewed": true,
+    "note": "\"fried shallots\": Proposed by normalize: 3 tbsp at about 5 g per tbsp of crispy fried shallots."
   },
   {
     "name": "fries",
@@ -3617,7 +3627,7 @@
     "unit": "ml",
     "isStaple": false,
     "aliases": [],
-    "reviewed": false,
+    "reviewed": true,
     "note": null
   },
   {
@@ -4878,7 +4888,7 @@
     "aliases": [
       "shaoxing wine"
     ],
-    "reviewed": false,
+    "reviewed": true,
     "note": "\"shaoxing wine\": Shaoxing is a Chinese rice wine; merged with rice wine."
   },
   {
@@ -4906,6 +4916,14 @@
     ],
     "reviewed": false,
     "note": "\"roasted pepper\": Assumed jarred roasted red peppers."
+  },
+  {
+    "name": "rock sugar",
+    "unit": "g",
+    "isStaple": false,
+    "aliases": [],
+    "reviewed": true,
+    "note": "\"rock sugar\": Proposed by normalize: 2.5 tbsp of crushed rock sugar at about 12 g per tbsp."
   },
   {
     "name": "rose water",
@@ -5418,6 +5436,14 @@
     "aliases": [],
     "reviewed": true,
     "note": null
+  },
+  {
+    "name": "soy sauce paste",
+    "unit": "ml",
+    "isStaple": false,
+    "aliases": [],
+    "reviewed": true,
+    "note": "\"soy sauce paste\": Proposed by normalize: Thick Taiwanese soy sauce paste, 1 tbsp is about 15 ml."
   },
   {
     "name": "soybean",

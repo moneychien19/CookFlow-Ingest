@@ -1,0 +1,40 @@
+{
+  "id": "c779fbbbc10a",
+  "text": "Omurice\nServes 2\n\nIngredients\n100-150 g ham\n4 eggs\n2 bowls cooked rice\n3-4 tbsp ketchup\na pinch of salt or black pepper\n0.5 onion\n\nMethod\nCook the rice.\nStir-fry the onion until translucent.\nAdd the ham and cook through.\nAdd the rice and break it up.\nSqueeze the ketchup onto an empty side of the pan and fry it for 20-30 seconds.\nMix the ketchup into the rice.\nSeason with salt or black pepper.\nFor the omelettes, beat 2 eggs with salt, pour into the pan, and cook over medium-low heat.\nTake it off the heat once the bottom has set.\nRepeat with the other 2 eggs to make a second omelette.\n",
+  "title": "Omurice",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "ham",
+      "measure": "100-150 g"
+    },
+    {
+      "name": "eggs",
+      "measure": "4"
+    },
+    {
+      "name": "cooked rice",
+      "measure": "2 bowls"
+    },
+    {
+      "name": "ketchup",
+      "measure": "3-4 tbsp"
+    },
+    {
+      "name": "salt",
+      "measure": "a pinch of"
+    },
+    {
+      "name": "black pepper",
+      "measure": "a pinch of"
+    },
+    {
+      "name": "onion",
+      "measure": "0.5"
+    }
+  ],
+  "instructions": "Cook the rice.\nStir-fry the onion until translucent.\nAdd the ham and cook through.\nAdd the rice and break it up.\nSqueeze the ketchup onto an empty side of the pan and fry it for 20-30 seconds.\nMix the ketchup into the rice.\nSeason with salt or black pepper.\nFor the omelettes, beat 2 eggs with salt, pour into the pan, and cook over medium-low heat.\nTake it off the heat once the bottom has set.\nRepeat with the other 2 eggs to make a second omelette.",
+  "unlisted": [],
+  "merges": []
+}

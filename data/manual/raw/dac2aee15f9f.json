@@ -1,0 +1,48 @@
+{
+  "id": "dac2aee15f9f",
+  "text": "Oyakodon (Chicken and Egg Bowl)\nServes 2\n\nIngredients\n300-350 g boneless chicken thigh\n1 onion\n3 eggs\n2 bowls cooked rice\n150 ml water\n2 tbsp soy sauce\n2 tbsp mirin\n2 tbsp rice wine\n1 tsp sugar\n\nMethod\nStir-fry the onion until translucent.\nAdd the chicken thigh and stir-fry together.\nAdd the water, soy sauce, mirin, rice wine, and sugar. Cover and simmer over medium-low heat for 6-8 minutes.\nPour in two-thirds of the beaten eggs and gently shake the pan until the eggs are half set.\nPour in the rest of the eggs, turn off the heat, cover, and let it sit for 1 minute.\n",
+  "title": "Oyakodon (Chicken and Egg Bowl)",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "boneless chicken thigh",
+      "measure": "300-350 g"
+    },
+    {
+      "name": "onion",
+      "measure": "1"
+    },
+    {
+      "name": "eggs",
+      "measure": "3"
+    },
+    {
+      "name": "cooked rice",
+      "measure": "2 bowls"
+    },
+    {
+      "name": "water",
+      "measure": "150 ml"
+    },
+    {
+      "name": "soy sauce",
+      "measure": "2 tbsp"
+    },
+    {
+      "name": "mirin",
+      "measure": "2 tbsp"
+    },
+    {
+      "name": "rice wine",
+      "measure": "2 tbsp"
+    },
+    {
+      "name": "sugar",
+      "measure": "1 tsp"
+    }
+  ],
+  "instructions": "Stir-fry the onion until translucent.\nAdd the chicken thigh and stir-fry together.\nAdd the water, soy sauce, mirin, rice wine, and sugar. Cover and simmer over medium-low heat for 6-8 minutes.\nPour in two-thirds of the beaten eggs and gently shake the pan until the eggs are half set.\nPour in the rest of the eggs, turn off the heat, cover, and let it sit for 1 minute.",
+  "unlisted": [],
+  "merges": []
+}

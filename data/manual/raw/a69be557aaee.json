@@ -1,0 +1,32 @@
+{
+  "id": "a69be557aaee",
+  "text": "Potato Soup\nServes 2\n\nIngredients\n3 potatoes\n1 strip bacon\n1 onion\n1000 ml water\n1.5 tsp chicken bouillon powder\n\nMethod\nStir-fry the onion until translucent.\nAdd the bacon and stir-fry together.\nAdd the water, chicken bouillon powder, and potatoes. Bring to a boil, then cook over medium heat for 20 minutes.\nTake out the potatoes, blend them into a purée, then return them to the pot and simmer over low heat for 10 minutes.\n",
+  "title": "Potato Soup",
+  "servings": 2,
+  "vegetarian": false,
+  "lines": [
+    {
+      "name": "potatoes",
+      "measure": "3"
+    },
+    {
+      "name": "bacon",
+      "measure": "1 strip"
+    },
+    {
+      "name": "onion",
+      "measure": "1"
+    },
+    {
+      "name": "water",
+      "measure": "1000 ml"
+    },
+    {
+      "name": "chicken bouillon powder",
+      "measure": "1.5 tsp"
+    }
+  ],
+  "instructions": "Stir-fry the onion until translucent.\nAdd the bacon and stir-fry together.\nAdd the water, chicken bouillon powder, and potatoes. Bring to a boil, then cook over medium heat for 20 minutes.\nTake out the potatoes, blend them into a purée, then return them to the pot and simmer over low heat for 10 minutes.",
+  "unlisted": [],
+  "merges": []
+}
