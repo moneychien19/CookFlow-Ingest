@@ -15,6 +15,12 @@ describe("parseCliArgs", () => {
     expect(parseCliArgs("steps", ["themealdb", "--only", "52772, 53050"])).toEqual({ source: "themealdb", only: ["52772", "53050"], maxRequests: 200 });
   });
 
+  it("takes a file for add", () => {
+    expect(parseCliArgs("add", ["我的食譜.txt"])).toEqual({ file: "我的食譜.txt", replace: false });
+    expect(parseCliArgs("add", ["a.txt", "--replace"])).toEqual({ file: "a.txt", replace: true });
+    expect(() => parseCliArgs("add", [])).toThrow("expected exactly one <file>");
+  });
+
   it.each([
     ["no source", "map", []],
     ["two sources", "map", ["a", "b"]],

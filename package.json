@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint",
     "test": "vitest run",
+    "ingest:add": "tsx src/cli/add.ts",
     "ingest:fetch": "tsx src/cli/fetch.ts",
     "ingest:map": "tsx src/cli/map.ts",
     "ingest:normalize": "tsx src/cli/normalize.ts",

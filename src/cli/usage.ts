@@ -1,5 +1,6 @@
 /** The `npm run ingest:<stage>` commands (SPEC §4). */
 const STAGES = {
+  add: "npm run ingest:add -- <file> [--replace]",
   fetch: "npm run ingest:fetch -- <source> [--limit <n>]",
   map: "npm run ingest:map -- <source>",
   normalize: "npm run ingest:normalize -- <source> [--limit <recipes>] [--max-requests <n>]",

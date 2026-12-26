@@ -6,8 +6,8 @@ The instructions are inside <instructions> tags; the tags and the title are not 
 
 What you may change:
 - Where steps start and end. One step is one action or a few closely related actions, usually one to three sentences.
-- Remove the original's own step labels: "step 1", "STEP 2 -", "1.", "2)", and bare step numbers at the start of a line or alone on a line. Nothing else may be removed.
-- Line breaks and spacing. Join lines that were wrapped in the middle of a sentence. Each step is one line.
+- Remove the original's own step labels: "step 1", "STEP 2 -", "1.", "2)", "步驟一：", "第1步", "1、", "①", and bare step numbers at the start of a line or alone on a line. Nothing else may be removed.
+- Line breaks and spacing. Join lines that were wrapped in the middle of a sentence. Each step is one line. Chinese and Japanese text needs no space where lines are joined.
 
 What you must keep exactly:
 - Every other word and number, with its punctuation and capitalization, including typos, odd spacing inside words, and amounts at the start of a line (e.g. "6 eggs, beaten").

@@ -89,6 +89,44 @@ The load then runs in one transaction: it inserts the reviewed ingredients that 
 
 The load writes to `DATABASE_URL`, the dev branch. `--prod` writes to `PROD_DATABASE_URL` instead, but first reads both schemas and compares them: tables, columns, constraints, indexes, enums, triggers, and applied migrations. If production differs from dev in anything (a migration run on one but not the other, for example), the load lists the differences and stops before writing.
 
+### Adding one recipe by hand
+`npm run ingest:add -- my-recipe.txt` adds a recipe from a plain text file, in any language.
+
+**File format.** There are no required headings or keywords, only a layout. For example, `my-recipe.txt`:
+
+```text
+Tomato Egg Stir Fry
+Serves 2
+
+Ingredients
+3 eggs, beaten
+2 tomatoes, cut into wedges
+1 tbsp vegetable oil
+salt to taste
+
+Method
+Heat the oil and scramble the eggs until just set. Take them out.
+Fry the tomatoes until soft, return the eggs, and season with salt.
+```
+
+| Part | Required | How to write it |
+|---|---|---|
+| Title | yes | On its own line |
+| Servings | no | "3人份", "Serves 2"; for a range, the lower number is used |
+| Ingredients | yes | One per line, name and amount in either order. Amounts can be vague ("適量", "to taste"), but Claude then estimates them |
+| Method | yes | On its own lines, after or before the ingredients, never on the same line as one. Step numbers are optional |
+| Headings, notes, credits | no | Cooking tips are kept as part of the method. Lines that aren't used (headings, photo credits) are listed when you run the command |
+
+Save it as UTF-8, one recipe per file, at most 20,000 characters.
+
+**What happens.** The command runs stages 2-6 for that recipe in one go:
+1. Claude splits the text into title, ingredient lines, and method. Code checks that every piece is in the text and that no amount was lost, cuts the method from the text itself, and lists the lines it left out.
+2. Rules, then Claude, map the ingredients. If two lines are the same ingredient, you're asked whether to merge them.
+3. Claude numbers the steps, with the usual word-by-word check.
+4. You see the result, with a warning if the method uses a food the ingredient list doesn't have, and confirm each new ingredient, then the recipe. Anything but `y` leaves it unapproved; running the command again continues where it stopped.
+
+It writes `data/manual/` and the catalog files, never a database. Load it like any other source: `npm run ingest:load -- manual`, then `--prod`. Loaded recipes are visible to every CookFlow user. To correct a recipe you already added, edit the text (keep the title) and add `--replace`; the next load updates it.
+
 ### Loads
 
 Each row is one load into CookFlow's database and what it added.
@@ -115,6 +153,7 @@ Each row is one load into CookFlow's database and what it added.
 | Source | Status |
 |---|---|
 | [TheMealDB](https://www.themealdb.com/api.php) | Loaded |
+| `manual`: recipes added one at a time with `ingest:add` | Ready, nothing loaded yet |
 
 Each source is an adapter (`src/sources/<name>/`) with a zod schema for its raw records and two functions: `fetch()` downloads and caches raw records, and `toSourceRecipe()` converts one into a common shape. Mapping, normalization, steps, review, validation, and loading are shared by all sources. A new source is registered in `src/sources/registry.ts`.
 
@@ -138,6 +177,8 @@ npm run ingest:load -- themealdb
 npm run ingest:load -- themealdb --prod --dry-run   # PROD_DATABASE_URL; checks its schema matches dev first
 npm run ingest:load -- themealdb --prod
 
+npm run ingest:add -- my-recipe.txt       # one recipe from a text file; calls Claude, asks before approving
+
 npm run typecheck && npm run lint && npm test
 ```
 
@@ -148,7 +189,8 @@ Stages that call Claude save after every recipe, so an interrupted run loses not
 ```
 src/
   cli/         one entry point per npm script; argument parsing and usage
-  sources/     source adapters (themealdb/) and the adapter registry
+  add/         ingest:add: splitting a text, merging duplicate lines, approval
+  sources/     source adapters (themealdb/, manual/) and the adapter registry
   schema/      zod schemas for every file format
   catalog/     catalog matching, bootstrap prompt, grouping proposals into entries
   map/         measure parsing and rule-based mapping
@@ -164,5 +206,6 @@ data/
   catalog/bootstrap-proposals.json  Claude's cached catalog proposals
   themealdb/raw/                    raw API responses
   themealdb/recipes.json            mapped and reviewed recipes
+  manual/                           recipes added with ingest:add (raw/ and recipes.json)
   themealdb/reports/                generated reports (git-ignored)
 ```

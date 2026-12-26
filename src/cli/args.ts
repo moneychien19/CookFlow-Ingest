@@ -11,6 +11,10 @@ export class UsageError extends CliError {
 const source = z.string().regex(/^[a-z][a-z0-9-]*$/, "lowercase letters, digits, and hyphens");
 
 const STAGE_ARGS = {
+  add: {
+    options: { replace: { type: "boolean" } },
+    schema: z.strictObject({ file: z.string().min(1), replace: z.boolean().default(false) }),
+  },
   fetch: {
     options: { limit: { type: "string" } },
     schema: z.strictObject({ source, limit: z.coerce.number().int().positive().default(100) }),
@@ -45,7 +49,7 @@ const STAGE_ARGS = {
 
 export type CliArgs<T extends Stage> = z.output<(typeof STAGE_ARGS)[T]["schema"]>;
 
-/** Parses `npm run ingest:<stage> -- <source> [options]`; throws `UsageError` with the usage line. */
+/** Parses `npm run ingest:<stage> -- <source> [options]` (`add` takes a file instead); throws `UsageError` with the usage line. */
 export function parseCliArgs<T extends Stage>(stage: T, argv: string[]): CliArgs<T> {
   const { options, schema } = STAGE_ARGS[stage] as { options: ParseArgsOptionsConfig; schema: z.ZodType };
   const fail = (message: string): never => {
@@ -58,13 +62,14 @@ export function parseCliArgs<T extends Stage>(stage: T, argv: string[]): CliArgs
   } catch (err) {
     return fail((err as Error).message);
   }
-  if (parsed.positionals.length !== 1) fail("expected exactly one <source>");
+  const positional = stage === "add" ? "file" : "source";
+  if (parsed.positionals.length !== 1) fail(`expected exactly one <${positional}>`);
 
   // --dry-run → dryRun; options that weren't passed are left out so schema defaults apply.
   const values = Object.fromEntries(
     Object.entries(parsed.values).map(([key, value]) => [key.replace(/-(\w)/g, (_, c: string) => c.toUpperCase()), value]),
   );
-  const result = schema.safeParse({ source: parsed.positionals[0], ...values });
+  const result = schema.safeParse({ [positional]: parsed.positionals[0], ...values });
   if (!result.success) return fail(z.prettifyError(result.error));
   return result.data as CliArgs<T>;
 }

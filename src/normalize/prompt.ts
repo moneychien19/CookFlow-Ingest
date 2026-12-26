@@ -26,6 +26,9 @@ Units: ${UNITS.join(", ")}. whole = produce by the piece; bunch = herbs and leaf
 Converting quantities:
 - Use typical sizes and densities: a medium potato is about 200 g, a medium onion about 150 g, a large carrot about 100 g; 1 tbsp of chopped herbs is about 0.1 bunch; 1 tbsp of a thick paste is about 15 g; 1 tbsp of grated ginger is about 6 g; 1 cup of uncooked rice is about 190 g.
 - For a vague amount of a non-staple ("to serve", "a handful", "for garnish"), estimate a typical amount for the dish and say so in the note.
+- For a vague amount of a staple ("適量", "to taste"), use quantity 1: the planner ignores staples.
+- Lines may be in any language; ingredient names you answer with are always the English catalog names. Taiwanese units: 1 台斤 is 600 g, 1 兩 is 37.5 g, 1 大匙 is 15 ml, 1 小匙 is 5 ml, 1 米杯 is 180 ml, 1 杯 is 240 ml.
+- Amounts joined with " + " ("1 + 2 tbsp") are the same ingredient listed more than once; answer with the total.
 - A range ("4-5 pound") takes the middle. A multiple ("2 x 400g tins") takes the total.
 - Round to at most 2 decimals. Quantities must be greater than 0.
 

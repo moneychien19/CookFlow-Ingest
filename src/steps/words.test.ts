@@ -37,6 +37,8 @@ describe("keepsEveryWord", () => {
     ["bare numbers on their own lines", "1\r\nChop.\r\n2\r\nFry.", ["Chop.", "Fry."]],
     ["bare numbers from 2 after an unnumbered first step", "Soak.\r\n2\r\nChop.\r\n3\r\nFry.", ["Soak.", "Chop.", "Fry."]],
     ["a heading merged into its step", "Prepare the chicken:\r\nCut it.", ["Prepare the chicken: Cut it."]],
+    ["Chinese split inside a line", "洋蔥切丁。熱鍋加油5ml，炒香。", ["洋蔥切丁。", "熱鍋加油5ml，炒香。"]],
+    ["Chinese step labels", "步驟一：切丁。\n第2步 炒香。\n3、起鍋。\n④上桌。\n5.享用。", ["切丁。", "炒香。", "起鍋。", "上桌。", "享用。"]],
     ["soft hyphens", "Mix the onion\u00adtomato masala.", ["Mix the oniontomato masala."]],
   ])("accepts %s", (_, original, steps) => {
     expect(keepsEveryWord(original, formatSteps(steps))).toBe(true);
@@ -52,6 +54,9 @@ describe("keepsEveryWord", () => {
     ["a dropped amount at the start of a line", "Stir in:\r\n6 eggs, beaten", ["Stir in: eggs, beaten"]],
     ["a lone 1 that is an amount", "Blend:\r\n1 tomato\r\n1 onion", ["Blend: tomato onion"]],
     ["a lone 2 that is an amount", "Stir in:\r\n2 eggs\r\nMix.", ["Stir in: eggs", "Mix."]],
+    ["a dropped Chinese character", "雞肉煮到全熟。", ["雞肉煮熟。"]],
+    ["a changed amount in Chinese text", "煮20分鐘。", ["煮10分鐘。"]],
+    ["a dropped amount at the start of a Chinese line", "加入\n1顆洋蔥", ["加入顆洋蔥"]],
     ["a dropped number mid-line", "Bake at 200C. 2. Rest.", ["Bake at 200C.", "Rest."]],
     ["text that isn't numbered steps", "Chop.\r\nFry.", ["Chop.\nFry."]],
   ])("rejects %s", (_, original, steps) => {

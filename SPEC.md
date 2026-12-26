@@ -23,9 +23,10 @@ This repo gets recipes from external sources into CookFlow's Postgres database i
 | 5 | Load approved recipes into the database: idempotent, one transaction |
 | 6 | Reports: unmapped lines, dropped recipes and why, counts per stage |
 | 7 | CI: typecheck, lint, test |
+| 8 | Add one recipe from a text file (§5.8) |
 
 ### Out (for now)
-- Sources other than TheMealDB. The adapter boundary exists so one can be added later (§4).
+- Sources other than TheMealDB and recipes added by hand. The adapter boundary exists so one can be added later (§4).
 - Detecting schema drift between this repo and CookFlow's migrations. The table definitions here are written by hand to match CookFlow's schema (§3). (Production is compared with the dev branch before a `--prod` load, §5.7, but neither is compared with this repo's definitions.)
 - Scheduled or continuous ingestion. Each run is started by hand.
 - Deleting or updating recipes that are no longer in the reviewed file.
@@ -154,7 +155,7 @@ When loading:
 4. Round mapped quantities to 2 decimals.
 
 ### 5.4 Duplicate ingredients in one recipe
-When two lines map to the same canonical ingredient, the recipe can't be stored as-is, because of the primary key. For now, the recipe is **dropped**, with the reason `duplicate ingredient "<name>"`. See the open questions (§8).
+When two lines map to the same canonical ingredient, the recipe can't be stored as-is, because of the primary key. The recipe is **dropped**, with the reason `duplicate ingredient "<name>"`. See the open questions (§8). Recipes added by hand can merge the lines instead (§5.8).
 
 ### 5.5 Normalization with Claude
 - Only unmapped lines (no quantity, no `method`) of `pending` recipes are sent, one request per recipe. Claude gets the whole recipe for context, the lines to answer, and the ingredient catalog. It returns one of:
@@ -220,6 +221,17 @@ When two lines map to the same canonical ingredient, the recipe can't be stored 
 - `--dry-run` validates and prints what would be inserted and updated, without writing.
 - Before writing, print the target database host and the counts.
 - The target is `DATABASE_URL` (the dev branch). `--prod` targets `PROD_DATABASE_URL` instead, after checking that production's schema matches the dev branch exactly: tables, columns (type, null, default), constraints, indexes, enums, triggers, and the applied drizzle migrations. Any difference, or both variables naming the same database, stops the load before anything is written. Load into dev first; it's where the data was checked.
+
+### 5.8 Adding one recipe by hand
+`npm run ingest:add -- <file> [--replace]` takes a plain text recipe in any language and runs map, normalize, steps, and review for it. `source = "manual"`; `sourceId` is the first 12 hex characters of the text's SHA-256.
+- Claude splits the text; code checks the answer. The title, names, and measures must be in the text, and every number on an ingredient line must be kept. The method is cut from the text by line number. A rejected answer is asked once more, then nothing is saved. Lines used nowhere are printed.
+- The raw record keeps the whole text next to the pieces.
+- Claude also lists foods the method uses that the ingredient list doesn't have (`unlisted`); code keeps those that are in the method. They're shown as a warning before approval and never added as lines.
+- **Duplicates can be merged** when the person agrees: the raw record's `merges` lists the lines to join, and `toSourceRecipe` joins names with " / " and measures with " + ", so §5.6 validation is unchanged. Quantities are added up; if one is missing, Claude works out the total.
+- The person confirms every unreviewed ingredient, then the recipe. The recipe is validated (§5.6) before it's approved. Without a terminal, nothing is approved.
+- The same text again resumes. A different text with the same title is refused unless `--replace`, which keeps the `sourceId` so the next load updates the row.
+- It never connects to a database; load is separate (§5.7).
+- In the step check (§5.5b), each Chinese or Japanese character counts as a word, and `步驟一：`, `第1步`, `1、`, and `①` count as step labels.
 
 ---
 
