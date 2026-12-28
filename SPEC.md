@@ -90,7 +90,7 @@ The tables are defined by hand in `src/db/schema.ts`. Keeping them in sync with 
    Each measure is converted once, here, into the ingredient's unit: "2 chicken breasts" → 400 g. CookFlow never converts at runtime.
 3. **Quantities fit `numeric(8,2)`:** greater than 0, at most 999999.99, and at most 2 decimals. The data is validated before loading, so the database never rounds a value silently.
 4. **Each canonical ingredient appears at most once per recipe**, because of the primary key (§5.4).
-5. **Staples** (salt, black pepper, olive oil, vegetable oil, water, sugar, ...) are flagged `is_staple`. They're still loaded as recipe lines.
+5. **Staples** are flagged `is_staple`: ingredients the cook keeps stocked and restocks as a matter of habit, so whether they're there matters and how much is left doesn't. That covers seasonings and condiments, baking basics, and everyday dairy and fresh flavorings (butter, cheese, cream, chili pepper). CookFlow owns the rule (CookFlow SPEC §3; the list was reviewed in CookFlow issue #10) and tracks staples as have / don't have. They're still loaded as recipe lines.
 6. **A recipe that can't be mapped cleanly is dropped**, never force-mapped. 50 good recipes are better than 100 noisy ones.
 
 ---
@@ -141,7 +141,7 @@ Source names are never stored as ingredients directly. Every line maps to a cata
 When loading:
 - **Only catalog rows (`owner_id is null`) are read or written.** Cooks can add their own ingredients in CookFlow, and one may share a name with a catalog entry ("chicken" in packs). The load never reads, matches, or changes those rows, and recipe lines always point at catalog rows. Inserts use `on conflict (name) where owner_id is null do nothing`.
 - **A missing ingredient is inserted only if an approved recipe uses it.** Catalog entries that no approved recipe uses aren't loaded.
-- **An existing ingredient is never modified.** If its `unit` or `is_staple` in the database differs from the catalog, the load fails. Quantities computed for one unit would be wrong in another: 1 pack of chicken loaded as 1 g.
+- **An existing ingredient is never modified.** If its `unit` or `is_staple` in the database differs from the catalog, the load fails. Quantities computed for one unit would be wrong in another: 1 pack of chicken loaded as 1 g. A reclassified staple is changed in both places: the catalog here, and each database with a one-off SQL script.
 
 ### 5.3 Rule-based mapping
 1. **Ingredient:** look up the lowercased, trimmed source name against catalog names and aliases. If nothing matches, the line is unmapped.
@@ -151,7 +151,7 @@ When loading:
    - `ml`: `ml`, `l`, `tsp`, `tbsp`, and `cup` convert to millilitres. A cup is 240 ml.
    - Preparation and size words that don't change the amount are allowed after the number or unit ("1 chopped", "2 large", "1 clove peeled crushed", "1kg cut into cubes"). Any other word makes the line unmapped.
    - Anything else is unmapped: a count for a weighed ingredient ("2 chicken breasts"), a volume for a weighed one ("1 cup rice"), a range or multiple ("4-5 pound", "2 x 400g"), or vague text ("a handful", "to taste").
-3. A staple whose measure doesn't convert ("to taste", "pinch", or "1 tsp" for a staple weighed in `g`) maps to a nominal quantity of `1` in the staple's unit, marked as nominal. The planner ignores staples, so the exact value doesn't matter.
+3. A staple whose measure doesn't convert ("to taste", "pinch", or "1 tsp" for a staple weighed in `g`) maps to a nominal quantity of `1` in the staple's unit, marked as nominal. The planner ignores how much of a staple there is, so the exact value doesn't matter.
 4. Round mapped quantities to 2 decimals.
 
 ### 5.4 Duplicate ingredients in one recipe

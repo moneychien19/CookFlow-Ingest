@@ -64,7 +64,7 @@ const AMOUNT = new RegExp(String.raw`^(?:${NUMBER}\s+(\d+)\/(\d+)|(\d+)\/(\d+)|$
 export function convertMeasure(measure: string, target: MeasureTarget): MeasureResult {
   const result = convert(measure, target.unit);
   if (result.ok || !target.isStaple) return result;
-  // The planner ignores staples, so a placeholder is fine (SPEC §5.3 step 3).
+  // The planner ignores how much of a staple there is, so a placeholder is fine (SPEC §5.3 step 3).
   return { ok: true, quantity: 1, nominal: true };
 }
 

@@ -54,6 +54,8 @@ Everything after fetch reads files committed to the repo, so a run can be reprod
 ### 0. Catalog bootstrap
 The catalog is the list of canonical ingredients every line must map to: `{ name, unit, isStaple, aliases, reviewed, note }`. It's drafted from TheMealDB's ingredient list (about 990 names). Claude proposes a canonical name, unit, and staple flag for each name; code groups the names into entries, with the source spellings as aliases ("red onion" → `onion`). Every entry starts `reviewed: false`. Proposals are cached, so a rerun only asks about new names.
 
+A **staple** is something the cook keeps stocked and restocks out of habit, so whether it's there matters and how much is left doesn't: seasonings and condiments, baking basics, and everyday dairy and fresh flavorings (butter, cheese, chili pepper). CookFlow defines the rule (its SPEC §3) and tracks staples as have / don't have. The list was reviewed in [CookFlow issue #10](https://github.com/moneychien19/CookFlow/issues/10).
+
 Units are the 7 that CookFlow's database allows: `whole`, `bunch`, `clove`, `count`, `pack` for counted things, and `g` / `ml`.
 
 ### 1. Fetch
@@ -63,7 +65,7 @@ Downloads recipes letter by letter (`search.php?f=a`, `b`, ...), skips the Desse
 For each ingredient line:
 1. Match the source name against catalog names and aliases.
 2. Convert the measure into the ingredient's unit: fractions and unicode fractions, `g`/`kg`/`oz`/`lb` → g, `tsp`/`tbsp`/`cup`/`l` → ml, counts and count words ("2 cloves", "1 bunch", "juice of 1"). Preparation words that don't change the amount ("1 chopped", "2 large") are allowed.
-3. A staple whose measure doesn't convert ("to taste", "pinch") gets a nominal quantity of 1, because the planner ignores staples.
+3. A staple whose measure doesn't convert ("to taste", "pinch") gets a nominal quantity of 1, because the planner ignores how much of a staple there is.
 4. Anything else stays unmapped with the reason, for example "a count for an ingredient measured in g". Rules never guess.
 
 A recipe where two lines map to the same ingredient is dropped, since CookFlow stores one row per ingredient per recipe.

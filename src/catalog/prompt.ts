@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { UNITS } from "@/schema/catalog";
 
+/** CookFlow's staple rule (its SPEC §3), shared by every prompt that proposes ingredients. */
+export const STAPLE_RULE = `true when a home cook keeps the ingredient stocked and restocks it as a matter of habit, so whether it's there matters and how much is left doesn't: seasonings and condiments (salt, black pepper, oils, vinegars, sugars, soy sauce, ketchup, stock cubes, dried herbs and spices), baking basics (flour, yeast, cornstarch), and everyday dairy and fresh flavorings (butter, cheese, cream, chili pepper). false for what's bought for a dish or counted: meat, fish, eggs, milk, yogurt, liquid stock, vegetables, fruit, fresh herbs, garlic, rice, and pasta. The planner tracks only whether the cook has a staple, not the amount.`;
+
 /** Stable across every request of a run, so it is cached. */
 export const SYSTEM_PROMPT = `You build the ingredient catalog for CookFlow, a meal planner that plans several meals around what is already in a home cook's pantry. The planner matches recipe ingredients to pantry items by canonical ingredient, so two names that a cook would treat as the same pantry item must map to the same canonical ingredient, and different pantry items must stay separate.
 
@@ -22,7 +25,7 @@ unit: the one unit every recipe and pantry quantity of this ingredient will be c
 - ml: liquids (milk, cream, stock, oils, sauces, vinegar, wine).
 - pack: only for items sold and used as a whole pack that has no sensible weight (rare; prefer g).
 
-isStaple: true for things a cook always has on hand and never shops for a specific recipe: salt, black pepper, cooking oils, water, sugar, flour, and common dried herbs and spices. The planner ignores staples.
+isStaple: ${STAPLE_RULE}
 
 note: null unless something needs a human reviewer's attention: a merge you're unsure of, a name that could mean two things, or why canonicalName is null. One short sentence.
 

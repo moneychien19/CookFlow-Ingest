@@ -144,7 +144,7 @@ async function approve(recipe: ReviewedRecipe, raw: ManualRaw, { store, confirm,
   const used = new Set(recipe.lines.map((l) => l.ingredient));
   const reviewed = new Set<string>();
   for (const entry of store.catalog().filter((e) => !e.reviewed && used.has(e.name))) {
-    const kind = `measured in ${entry.unit}${entry.isStaple ? ", a staple the planner ignores" : ""}`;
+    const kind = `measured in ${entry.unit}${entry.isStaple ? ", a staple (tracked as have / don't have, not by amount)" : ""}`;
     if (!(await confirm(`New ingredient "${entry.name}", ${kind}. Correct? (the unit can't change after loading)`))) {
       log(`Pending: fix "${entry.name}" in data/ingredients.json and set "reviewed": true, then run the command again.`);
       return recipe;
